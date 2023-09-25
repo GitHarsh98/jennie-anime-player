@@ -20,18 +20,18 @@
     ]
   },
   "scripts": {
-    "build": "node ./scripts/dispatch build all",
-    "build:all": "node ./scripts/dispatch build all",
-    "build:react": "node ./scripts/dispatch build react",
-    "build:python": "node ./scripts/dispatch build python",
-    "build:package:linux": "node ./scripts/dispatch package linux",
-    "build:package:mac": "node ./scripts/dispatch package mac",
-    "build:package:windows": "node ./scripts/dispatch package windows",
+    "build": "node init && node ./scripts/dispatch build all",
+    "build:all": "node init && node ./scripts/dispatch build all",
+    "build:react": "node init && node ./scripts/dispatch build react",
+    "build:python": "node init && node ./scripts/dispatch build python",
+    "build:package:linux": "node init && node ./scripts/dispatch package linux",
+    "build:package:mac": "node init && node ./scripts/dispatch package mac",
+    "build:package:windows": "node init && node ./scripts/dispatch package windows",
     "clean": "node ./scripts/dispatch clean",
     "eject": "react-scripts eject",
-    "start": "node ./scripts/dispatch start",
-    "start:electron": "electron .",
-    "start:react": "react-scripts start",
+    "start": "node init && node ./scripts/dispatch start",
+    "start:electron": "node init && electron .",
+    "start:react": "node init && react-scripts start",
     "test": "react-scripts test"
   },
   "build": {
